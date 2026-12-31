@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bluegrass Honey-Do">
+  <rect width="64" height="64" rx="16" fill="#3F5E48"/>
+  <path d="M12 30 L32 14 L52 30" fill="none" stroke="#F6F0E4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 28 V50 H44 V28" fill="none" stroke="#F6F0E4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 50 V38 H36 V50" fill="none" stroke="#E7C7B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
