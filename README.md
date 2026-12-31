@@ -40,7 +40,7 @@ npm run build
 
 The built site is in `dist/`.
 
-For GitHub Pages at `https://wf9fyr78vt-cmd.github.io/bluegrass-honey-do/`, build with the project path:
+For GitHub Pages, including `https://wf9fyr78vt-cmd.github.io/bluegrass-honey-do/` and the custom domain, build with relative asset paths:
 
 ```bash
 npm run build:pages
